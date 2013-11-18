@@ -103,3 +103,6 @@ cd loxigen
 make java-eclipse
 # Eclipse: Import loxigen/openflowj with "Import Existing project into workspace"
 ```
+ - Do not use mvn eclipse:eclipse directly. The eclipse workspace is patched by make java-eclipse
+ - Do not use "Import Maven Project into Workspace" – the loxigen project is set up in a particular way that doesn't roll well with the eclipse maven plugin
+ - Obviously, do not edit the files under gen-src directly – they will be overriden. Instead, edit the logic under java_gen/ and java_gen/templates
