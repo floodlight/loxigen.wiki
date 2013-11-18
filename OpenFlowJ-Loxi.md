@@ -91,3 +91,15 @@ git clone git@github.com:floodlight/loxigen.git
 cd loxigen
 make install-java
 ```
+
+# Developing OpenFlowJ-Loxi
+
+## Setting up an Eclipse development environment for OpenFlowJ-Loxi
+
+```bash
+# go to the loxi main repo at https://github.com/floodlight/loxigen/, fork repo to your user
+git clone git@github.com:${myuser}/loxigen.git
+cd loxigen
+make java-eclipse
+# Eclipse: Import loxigen/openflowj with "Import Existing project into workspace"
+```
