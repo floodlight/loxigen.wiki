@@ -9,9 +9,9 @@ OpenFlowJ-Loxi is the Java artifact of Loxigen. It exposes the OpenFlow protocol
 * Value Types (static concepts) like IP address, Mac Address, Ports etc. are exposed as instance-controlled immutable objects (pattern: OFPort.of(123) ).
 * Both messages and Value types are immutable - Builders are available to gradually build those objects.
 
-<div style="float:left; padding: 1em; border: 1px solid #ccc">
+<div>
 <img alt="Message Interfaces and Value Type Classes" src="https://raw.github.com/wiki/floodlight/loxigen/figures/interfaces-value-types.png" width="400" />
 </div>
-<div style="float:left; padding: 1em; border: 1px solid #ccc">
+<div>
 <img alt="Message Interfaces and Implementations" src="https://raw.github.com/wiki/floodlight/loxigen/figures/interfaces-classes.png" width="400" />
 </div>
