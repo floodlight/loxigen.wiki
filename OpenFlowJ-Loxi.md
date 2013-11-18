@@ -44,3 +44,50 @@ OpenFlowJ-Loxi is the Java artifact of Loxigen. It exposes the OpenFlow protocol
                         );
         OFFlowAdd flowAdd = builder.build();
 ```
+
+# Using OpenFlowJ-Loxi in a Project
+
+OpenFlowJ-Loxi is published as a maven artifact (currently only as a snapshot, a release version coming soon).
+
+## Step 1: Add module as a maven dependency
+
+To add it to a maven project as a dependency do the following:
+
+```xml
+<project>
+   [...]
+   <dependencies>
+        <dependency>
+            <groupId>org.projectfloodlight</groupId>
+            <artifactId>openflowj</artifactId>
+            <version>0.3-SNAPSHOT</version>
+        </dependency>
+   </dependencies>
+</project>
+```
+
+## Step 2a: Add the Sonatype snapshot repository
+
+Because openflowj-loxi is currently in snapshot state (i.e., active development is happening), it is not yet available from Maven Central. You can get the snapshot from the public The ProjectFloodlight Sonatype OSS repository or your can build and install the artifact locally.
+
+```xml
+<project>
+  [...]
+  <repositories>
+    [...]
+    <repository>
+      <id>sonatype-oss-snapshot</id>
+      <name>Sonatype OSS snapshot repository</name>
+      <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+    </repository>
+  </repositories>
+</project>
+```
+
+## Step 2b: Install artifact locally
+
+```bash
+git clone git@github.com:floodlight/loxigen.git
+cd loxigen
+make install-java
+```
