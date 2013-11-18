@@ -35,9 +35,7 @@ OpenFlowJ-Loxi is the Java artifact of Loxigen. It exposes the OpenFlow protocol
                                 .setMasked(MatchField.IN_PORT, OFPort.of(4), OFPort.of(5))
                                 .setExact(MatchField.ETH_TYPE, EthType.IPv6)
                                 .setExact(MatchField.IP_PROTO, IpProtocol.TCP)
-                                .setMasked(MatchField.IPV6_SRC,
-                                        IPv6Address.of(0x1CCAFE1CB1101C00l, 0x0028000000000000l),
-                                        IPv6Address.of(0xFFFFFFFFFFF0FFFFl, 0x1C2C3C0000000000l))
+                                .setMasked(MatchField.IPV6_SRC, IPv6WithMask.of("2001:1e76:23::/32")
                                 .build())
                 .setInstructions(
                         ImmutableList.<OFInstruction> of(
