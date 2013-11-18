@@ -39,8 +39,8 @@ OpenFlowJ-Loxi is the Java artifact of Loxigen. It exposes the OpenFlow protocol
                                 .build())
                 .setInstructions(
                         ImmutableList.<OFInstruction> of(
-                                factory.instructions().gotoTable(TableId.of(4)), factory
-                                        .instructions().gotoTable(TableId.of(7))));
-        ;
+                                factory.instructions().gotoTable(TableId.of(4))
+                             )
+                        );
         OFFlowAdd flowAdd = builder.build();
 ```
