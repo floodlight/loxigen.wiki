@@ -1,6 +1,6 @@
 # Overview
 
-OpenFlowJ-Loxi is the Java artifact of Loxigen. It exposes the OpenFlow protocol through a version-agnostic, fluent Java API. 
+OpenFlowJJ-Loxi is the Java artifact of Loxigen. It exposes the OpenFlow protocol through a version-agnostic, fluent Java API. 
 
 # Architecture
 
